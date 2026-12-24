@@ -62,8 +62,7 @@ Sans câble, le téléphone et le PC doivent être sur le même Wi-Fi. Dans l'ap
 dentée et saisissez l'adresse du PC, par exemple `192.168.1.20:8000`.
 
 Pour se passer du PC, hébergez le serveur avec `render.yaml`, puis saisissez son adresse `https://...`
-de la même façon. L'offre gratuite de Render s'endort après 15 minutes : ouvrez l'adresse une minute
-avant une démonstration.
+de la même façon.
 
 ## Tests
 
